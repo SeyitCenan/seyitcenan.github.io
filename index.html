@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emlak Baronu / Haggle Baron</title>
+<meta name="description" content="Emlak al, pazarlık et, sat ve ofisini büyüt. Buy, haggle, sell and grow your real estate office.">
+<script>
+  // Yalnızca telefon/tablette mağazaya yönlendir; masaüstünde sayfa görünür.
+  (function () {
+    var ua = navigator.userAgent;
+    if (/Android/i.test(ua)) {
+      location.replace("https://play.google.com/store/apps/details?id=com.seyit.emlakbaronu");
+    } else if (/iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1)) {
+      location.replace("https://apps.apple.com/app/id6834767738");
+    }
+  })();
+</script>
+<style>
+  :root { --bg:#F4EFE6; --surface:#FBF8F2; --border:#E3DACA; --text:#2B2A33; --muted:#6B6860; --primary:#2F6F73; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#1E2328; --surface:#272D33; --border:#38414A; --text:#ECE7DD; --muted:#A39E93; --primary:#4FA3A5; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:40px 16px 64px; }
+  article { background:var(--surface); border:1px solid var(--border); border-radius:14px; padding:28px 20px; }
+  h1 { font-size:1.8rem; margin:0 0 8px; }
+  p { margin:10px 0; }
+  .muted { color:var(--muted); }
+  ul { padding-left:0; list-style:none; margin:20px 0 0; }
+  li { margin:10px 0; }
+  a { color:var(--primary); overflow-wrap:anywhere; }
+  a.btn { display:block; padding:14px 16px; border:1px solid var(--primary); border-radius:10px; text-align:center; text-decoration:none; font-weight:600; }
+  a.btn:hover { background:var(--primary); color:var(--surface); }
+  footer { margin-top:24px; }
+</style>
+</head>
+<body>
+<main>
+<article>
+<h1>Emlak Baronu <span class="muted">/ Haggle Baron</span></h1>
+<p>Emlak al, pazarlık et, sat ve ofisini büyüterek mülk imparatorluğunu kur.<br>
+<span class="muted" lang="en">Buy, haggle, sell and grow your office into a property empire.</span></p>
+<ul>
+  <li><a class="btn" href="https://play.google.com/store/apps/details?id=com.seyit.emlakbaronu">Google Play</a></li>
+  <li><a class="btn" href="https://apps.apple.com/app/id6834767738">App Store</a></li>
+</ul>
+<footer class="muted">
+  <p>Destek / Support: <a href="mailto:seyitcenan.games@gmail.com">seyitcenan.games@gmail.com</a></p>
+  <p><a href="https://seyitcenan.github.io/emlak-baronu-site/gizlilik.html">Gizlilik Politikası / Privacy Policy</a></p>
+</footer>
+</article>
+</main>
+</body>
+</html>
